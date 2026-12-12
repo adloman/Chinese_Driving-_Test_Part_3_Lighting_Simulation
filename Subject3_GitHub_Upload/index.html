@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<!-- Landing page for the GitHub Pages site.
+     Links two self-contained pages that sit beside it in the same repo. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#05070f">
+<title>Subject 3 - Night Lights</title>
+<style>
+    :root {
+        --bg: #04060c;
+        --card: #0d1019;
+        --card-2: #121724;
+        --line: rgba(255, 255, 255, .08);
+        --text: #eef2fa;
+        --muted: #8e97ab;
+        --accent: #ffb638;
+        --accent-2: #ff8a1e;
+        --accent-ink: #180f00;
+        --blue: #59a8ff;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        color: var(--text);
+        background:
+            radial-gradient(ellipse at 50% -10%, rgba(255, 182, 56, .10), transparent 55%),
+            radial-gradient(ellipse at 50% 120%, rgba(60, 110, 255, .10), transparent 55%),
+            var(--bg);
+        min-height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 16px;
+    }
+    .wrap { width: min(900px, 100%); }
+    .head { text-align: center; margin-bottom: 28px; }
+    .kicker { font-size: .6rem; letter-spacing: .32em; color: var(--accent); }
+    h1 {
+        margin: 8px 0 8px;
+        font-size: clamp(2rem, 6vw, 3rem);
+        line-height: 1.08;
+        letter-spacing: -.01em;
+    }
+    h1 span {
+        background: linear-gradient(135deg, var(--accent), var(--accent-2));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    .head p { margin: 0 auto; max-width: 520px; font-size: .84rem; line-height: 1.6; color: var(--muted); }
+
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+    .card {
+        display: flex;
+        flex-direction: column;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 22px 22px 20px;
+        text-decoration: none;
+        color: inherit;
+        transition: transform .15s, border-color .15s, background .15s;
+    }
+    .card:hover { transform: translateY(-2px); border-color: rgba(255, 182, 56, .45); background: var(--card-2); }
+    .card.words:hover { border-color: rgba(89, 168, 255, .45); }
+
+    .chip {
+        align-self: flex-start;
+        font-size: .56rem;
+        letter-spacing: .18em;
+        color: var(--muted);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 2px 10px;
+        margin-bottom: 12px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 1.25rem; letter-spacing: .01em; }
+    .card p { margin: 0 0 16px; font-size: .8rem; line-height: 1.55; color: var(--muted); }
+    .card ul { margin: 0 0 18px; padding: 0; list-style: none; }
+    .card li { position: relative; padding-left: 16px; margin-bottom: 6px; font-size: .76rem; line-height: 1.45; color: var(--muted); }
+    .card li::before {
+        content: "";
+        position: absolute;
+        left: 0; top: .45em;
+        width: 6px; height: 6px;
+        border-radius: 50%;
+        background: var(--accent);
+        opacity: .8;
+    }
+    .card.words li::before { background: var(--blue); }
+
+    .go {
+        margin-top: auto;
+        display: block;
+        text-align: center;
+        padding: 14px;
+        border-radius: 13px;
+        font-size: .78rem;
+        font-weight: 800;
+        letter-spacing: .12em;
+        color: var(--accent-ink);
+        background: linear-gradient(135deg, var(--accent), var(--accent-2));
+        box-shadow: 0 8px 22px rgba(0, 0, 0, .45);
+    }
+    .card.words .go {
+        color: #04121f;
+        background: linear-gradient(135deg, #7cc2ff, var(--blue));
+    }
+
+    .foot {
+        margin-top: 22px;
+        text-align: center;
+        font-size: .64rem;
+        line-height: 1.7;
+        color: var(--muted);
+        opacity: .85;
+    }
+    .foot b { color: var(--text); }
+
+    @media (max-width: 720px) {
+        .grid { grid-template-columns: 1fr; }
+        .card { padding: 20px; }
+    }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+    <div class="head">
+        <div class="kicker">SUBJECT 3 &middot; NIGHT LIGHTS</div>
+        <h1>Lighting test <span>+</span> word drill</h1>
+        <p>Two self-contained practice pages for the Chinese driving-test lighting simulation. Everything runs in the browser; nothing to install, and every recording is built into the page.</p>
+    </div>
+
+    <div class="grid">
+        <a class="card" href="Chinese_Driving_Test_v3.2.html">
+            <span class="chip">v3.2 &middot; TEST</span>
+            <h2>Lighting simulation</h2>
+            <p>The full listening test, the way the examiner runs it.</p>
+            <ul>
+                <li>27 spoken prompts, all audio inside</li>
+                <li>groups of 7, or 10, or the whole set</li>
+                <li>clock starts only when the prompt ends</li>
+                <li>review a whole group afterwards</li>
+            </ul>
+            <span class="go">OPEN THE TEST</span>
+        </a>
+
+        <a class="card words" href="Chinese_Driving_Words_v1.1.html">
+            <span class="chip">v1.1 &middot; VOCABULARY</span>
+            <h2>Word drill</h2>
+            <p>The fifty words those prompts are built from.</p>
+            <ul>
+                <li>keyword-weighted, three exercise types</li>
+                <li>a spoken clip for every word</li>
+                <li>fill-the-gap in real prompt sentences</li>
+                <li>wrong words come back until cleared</li>
+            </ul>
+            <span class="go">OPEN THE DRILL</span>
+        </a>
+    </div>
+
+    <p class="foot">
+        Works offline once loaded &middot; pinyin and English only, no Chinese characters<br>
+        On a phone: open a page, then <b>Share &rarr; Add to Home Screen</b> to keep it one tap away.
+    </p>
+
+</div>
+</body>
+</html>
